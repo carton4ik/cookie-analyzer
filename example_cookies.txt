@@ -1,0 +1,4 @@
+@"# Netscape HTTP Cookie File
+.example.com	TRUE	/	FALSE	1735689600	theme	dark
+.google.com	TRUE	/	TRUE	1767225600	_session	id12345
+"@ | Out-File -FilePath example_cookies.txt -Encoding utf8
